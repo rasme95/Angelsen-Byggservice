@@ -116,7 +116,7 @@
         + "<h2>" + escapeHtml(project.title) + "</h2>"
         + "</div>"
         + "<div class=\"gallery-main\">"
-        + "<button class=\"open-lightbox-button gallery-expand-button\" type=\"button\" data-project-index=\"" + projectIndex + "\" aria-label=\"" + escapeAttribute('Forstørr bilde av ' + project.title) + "\"><span aria-hidden=\"true\">⤢</span></button>"
+        + "<button class=\"open-lightbox-button gallery-expand-button\" type=\"button\" data-project-index=\"" + projectIndex + "\" aria-label=\"" + escapeAttribute('Forstørr bilde av ' + project.title) + "\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14 5h5v5M19 5l-6 6M10 19H5v-5M5 19l6-6\"/></svg></button>"
         + (project.images.length > 1 ? "<button class=\"gallery-nav prev\" type=\"button\" data-project-index=\"" + projectIndex + "\" data-shift=\"-1\" aria-label=\"" + escapeAttribute('Forrige bilde: ' + project.title) + "\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m15 5-7 7 7 7\"/></svg></button>" : '')
         + "<img loading=\"lazy\" decoding=\"async\" src=\"" + escapeAttribute(store.resolveAssetPath(currentImage)) + "\" alt=\"" + escapeAttribute(project.title + " bilde " + (currentIndex + 1)) + "\">"
         + (project.images.length > 1 ? "<button class=\"gallery-nav next\" type=\"button\" data-project-index=\"" + projectIndex + "\" data-shift=\"1\" aria-label=\"" + escapeAttribute('Neste bilde: ' + project.title) + "\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 5 7 7-7 7\"/></svg></button><span class=\"gallery-count\" aria-live=\"polite\">" + (currentIndex + 1) + " / " + project.images.length + "</span>" : '')

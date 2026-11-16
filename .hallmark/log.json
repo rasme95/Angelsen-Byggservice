@@ -1,0 +1,22 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "catalogue",
+  "theme": "brand",
+  "axes": "warm paper, Manrope, burgundy",
+  "hero": "split",
+  "nav": "compact",
+  "footer": "information row",
+  "imagery": "existing project photographs",
+  "photos": [],
+  "entry": "home",
+  "fingerprint": "angelsen-local-redesign",
+  "sections": "hero, projects, contact, footer",
+  "signature": "project photography",
+  "waived": [],
+  "prompt": "Local redesign and audit of Angelsen Byggservice",
+  "date": "2026-11-16"
+ }
+]

@@ -1,0 +1,7 @@
+{
+  "scope": "lokal redesign og audit av forsiden",
+  "source": "index.html og assets/css/site.css ved start av oppgaven",
+  "preserved": ["logo", "burgunder aksent", "kontaktskjema", "prosjektgalleri", "navigasjon", "administrasjon"],
+  "introduced": ["prosjektfoto i toppfelt", "åpnere seksjoner", "prosjekter i én kolonne"],
+  "backup": "angelsen-for-hallmark.zip"
+}
